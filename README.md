@@ -1,1 +1,1 @@
-# django-shablon-2
+c:\Users\hopec\django-rest-api-dars-1\venv# django-shablon-2
